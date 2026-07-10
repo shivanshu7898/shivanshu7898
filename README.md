@@ -14,7 +14,7 @@
 
 - 🔭 I'm currently working on **exciting web projects**
 - 🌱 I'm always learning something new in the **JS ecosystem**
-- 💬 Ask me about **HTML, CSS, JavaScript, React**
+- 💬 Ask me about **JavaScript, React, node.js, express, SQL and Mongoose**
 - ⚡ Fun fact: I love solving problems on **LeetCode** in my free time
 
 ---
